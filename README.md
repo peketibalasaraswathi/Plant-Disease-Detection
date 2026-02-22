@@ -1,0 +1,35 @@
+# 🌿 Plant Disease Detection System
+
+A CNN-based deep learning web application to detect plant diseases from leaf images.
+
+## 🚀 Features
+- Image classification using Convolutional Neural Networks (CNN)
+- 92%+ validation accuracy
+- Streamlit web interface
+- Real-time prediction with confidence score
+
+## 🛠 Tech Stack
+- Python
+- TensorFlow / Keras
+- Streamlit
+- OpenCV
+
+## 📂 Dataset
+PlantVillage Dataset (subset of 4–5 classes)
+
+## ▶️ Run Locally
+
+1. Clone repository:
+   git clone <your-repo-url>
+
+2. Install dependencies:
+   pip install -r requirements.txt
+
+3. Run app:
+   streamlit run app.py
+
+## 📸 Demo
+Upload a leaf image to detect disease and view prediction confidence.
+
+---
+Developed as an academic deep learning project.
